@@ -1,0 +1,15 @@
+{
+  "name": "jaxazam",
+  "description": "Agent skills for consistent workflows and high engineering standards.",
+  "owner": {
+    "name": "James Poindexter"
+  },
+  "plugins": [
+    {
+      "name": "ai-skills",
+      "source": "./",
+      "description": "Agent skills for consistent workflows and high engineering standards.",
+      "license": "MIT"
+    }
+  ]
+}
